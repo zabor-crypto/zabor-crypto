@@ -7,8 +7,8 @@ execution modelling and portfolio decisions.
 
 **ZBVN Ecosystem / Independent Systematic Trading & Quant Research, 2013–Present.**
 My work spans research, production engineering and portfolio/risk ownership.
-Managed systematic trading capital across proprietary/owned capital and external/prop trading
-allocations, with peak capital under management up to $25M.
+Managed proprietary capital and external trading allocations, with responsibility for sizing,
+portfolio risk and execution.
 Ran 10+ live strategies at peak across BTC, ETH and liquid altcoin perpetuals.
 
 I am interested in three directions equally: **Quant / ML / AI Research**, **Execution Engineering**
@@ -21,7 +21,7 @@ and **Systematic Portfolio Management**.
 | [Research Intelligence Platform](https://github.com/zabor-crypto/research-intelligence-platform) | Research triage, structured hypotheses and deterministic eligibility checks around replaceable LLM providers | [Offline quickstart](https://github.com/zabor-crypto/research-intelligence-platform#quickstart-fully-offline-mock-llm) |
 | [AIQE](https://github.com/zabor-crypto/aiqe) | Bounded changes and evidence-backed completion for AI-assisted engineering, built quant-first | [Lookahead demo](https://github.com/zabor-crypto/aiqe/tree/main/examples/lookahead-demo) |
 | [zaBor](https://github.com/zabor-crypto/zaBor) | Market-data capture, operational risk controls, microstructure tooling and reproducible research | [Toolkit overview](https://github.com/zabor-crypto/zaBor#three-flagship-components) |
-| [SMLT research code](https://github.com/zabor-crypto/smlt-pif-research-code) | An academic portfolio-research prototype, with explicit data and reproduction limits | [Source and scope](https://github.com/zabor-crypto/smlt-pif-research-code#readme) |
+| [SMLT academic hedging case](https://zabor-crypto.github.io/smlt-pif-research-site/en.html) | An academic portfolio hedge study, with explicit data and reproduction limits | [Academic code release](https://github.com/zabor-crypto/smlt-pif-research-code#readme) |
 
 ## How I use AI agents
 
