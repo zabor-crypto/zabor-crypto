@@ -5,23 +5,30 @@
 I build Python systems that carry research from a falsifiable hypothesis through validation,
 execution modelling and portfolio decisions.
 
+## Portfolio Construction & Risk
+
+- [Portfolio Construction Lab](https://github.com/zabor-crypto/portfolio-construction-lab#readme) — run a synthetic allocation that screens same-direction duplicates and enforces weight caps.
+- [SMLT team study](https://zabor-crypto.github.io/smlt-pif-research-site/en.html) — read the English academic case on portfolio hedging and execution constraints.
+- [Adaptive PIF Research](https://github.com/zabor-crypto/adaptive-pif-research#readme) — trace an invented futures overlay through decision, fill, margin and scenario tail loss.
+- [Shared-account replay](https://github.com/zabor-crypto/zaBor/tree/main/examples/shared_account_replay) — follow two synthetic order sources competing for one pool of collateral.
+
+## Quant Research / Applied ML
+
+- [Research Intelligence Platform](https://github.com/zabor-crypto/research-intelligence-platform#review-the-project-in-five-minutes) — run the offline test that takes an example source through eligibility checks to an exported backtest specification.
+
 **ZBVN Ecosystem / Independent Systematic Trading & Quant Research, 2013–Present.**
 My work spans research, production engineering and portfolio/risk ownership.
-Managed systematic trading capital across proprietary/owned capital and external/prop trading
-allocations, with peak capital under management up to $25M.
+Managed proprietary capital and external trading allocations, with responsibility for sizing,
+portfolio risk and execution.
 Ran 10+ live strategies at peak across BTC, ETH and liquid altcoin perpetuals.
-
-I am interested in three directions equally: **Quant / ML / AI Research**, **Execution Engineering**
-and **Systematic Portfolio Management**.
 
 ## Selected engineering work
 
 | Project | What it demonstrates | Start here |
 |---|---|---|
-| [Research Intelligence Platform](https://github.com/zabor-crypto/research-intelligence-platform) | Research triage, structured hypotheses and deterministic eligibility checks around replaceable LLM providers | [Offline quickstart](https://github.com/zabor-crypto/research-intelligence-platform#quickstart-fully-offline-mock-llm) |
 | [AIQE](https://github.com/zabor-crypto/aiqe) | Bounded changes and evidence-backed completion for AI-assisted engineering, built quant-first | [Lookahead demo](https://github.com/zabor-crypto/aiqe/tree/main/examples/lookahead-demo) |
 | [zaBor](https://github.com/zabor-crypto/zaBor) | Market-data capture, operational risk controls, microstructure tooling and reproducible research | [Toolkit overview](https://github.com/zabor-crypto/zaBor#three-flagship-components) |
-| [SMLT research code](https://github.com/zabor-crypto/smlt-pif-research-code) | An academic portfolio-research prototype, with explicit data and reproduction limits | [Source and scope](https://github.com/zabor-crypto/smlt-pif-research-code#readme) |
+| [PNEUMA](https://www.pneuma.trade/) | Trading research product | [Public site](https://www.pneuma.trade/) |
 
 ## How I use AI agents
 
